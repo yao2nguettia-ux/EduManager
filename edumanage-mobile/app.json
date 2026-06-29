@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "EduManage CI",
+    "slug": "edumanage-ci",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B5E20"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/edumanage-ci"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ci.gouv.education.edumanage",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Utilisé pour la photo de profil des élèves.",
+        "NSPhotoLibraryUsageDescription": "Accès aux photos pour les profils élèves."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1B5E20"
+      },
+      "package": "ci.gouv.education.edumanage",
+      "versionCode": 1,
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#1B5E20",
+          "sounds": []
+        }
+      ]
+    ],
+    "extra": {
+      "API_URL":         "https://edumanage.ci/api/v1",
+      "eas": {
+        "projectId": "edumanage-ci-project-id"
+      }
+    }
+  }
+}
